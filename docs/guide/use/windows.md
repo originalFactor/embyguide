@@ -10,7 +10,7 @@
 
 在开始菜单中，找到Microsoft Store，打开，在顶部搜索栏搜索 `Hills Lite`
 
-![image-20251211233858687](windows.assets/image-20251211233858687.png)
+![image-20251211233858687](./windows.assets/image-20251211233858687.png)
 
 进入该页面后，点击安装即可。
 
@@ -18,15 +18,15 @@
 
 从开始菜单中打开 Hills Lite，界面如下
 
-![image-20251211234009945](windows.assets/image-20251211234009945.png)
+![image-20251211234009945](./windows.assets/image-20251211234009945.png)
 
 点击左下角的“添加服务器”选项，根据之前获取的信息填写，点击登录
 
-![image-20251212000221459](windows.assets/image-20251212000221459.png)
+![image-20251212000221459](./windows.assets/image-20251212000221459.png)
 
 在侧边栏选择对应服务器，即可享受
 
-![image-20251212000334346](windows.assets/image-20251212000334346.png)
+![image-20251212000334346](./windows.assets/image-20251212000334346.png)
 
 ## 继续
 
