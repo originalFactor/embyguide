@@ -27,19 +27,19 @@ sudo flatpak install flathub moe.tsuna.tsukimi
 flatpak run moe.tsuna.tsukimi
 ```
 
-![image-20251212012111154](linux.assets/image-20251212012111154.png)
+![image-20251212012111154](./linux.assets/image-20251212012111154.png)
 
 点击 Add Server
 
-![image-20251212012144702](linux.assets/image-20251212012144702.png)
+![image-20251212012144702](./linux.assets/image-20251212012144702.png)
 
 填写名称、选择https协议、填写域名和端口、用户名（Username）、密码（Password），点击 Add
 
-![image-20251212012324430](linux.assets/image-20251212012324430.png)
+![image-20251212012324430](./linux.assets/image-20251212012324430.png)
 
 回到这个界面，点击新添加的服务器
 
-![image-20251212012402179](linux.assets/image-20251212012402179.png)
+![image-20251212012402179](./linux.assets/image-20251212012402179.png)
 
 可以使用（我使用的WSL安装的所以中文乱码，理论上正常Linux无此问题）
 

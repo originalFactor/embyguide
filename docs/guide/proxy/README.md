@@ -8,7 +8,7 @@
 
 登录[官网](https://dash.ouonetwork.com/register?i=uKb9Y56n)，在首页点击“复制链接”按钮
 
-![image-20251212005436121](README.assets/image-20251212005436121.png)
+![image-20251212005436121](./README.assets/image-20251212005436121.png)
 
 **注意目前为止订阅链接有效期仅有5分钟，软件导入后记得修改自动更新为停用或间隔为0**
 

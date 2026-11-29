@@ -13,6 +13,6 @@
     "vuepress": "next"
   },
   "dependencies": {
-    "vite": "^6.4.1"
+    "vite": "^6.4.5"
   }
 }
